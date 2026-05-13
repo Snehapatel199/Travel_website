@@ -1,0 +1,11 @@
+.gallery__img {
+  width: 100%;
+  display: block;
+  border-radius: 10px;
+  transition: 0.25s;
+}
+
+.gallery__img:hover {
+  transform: scale(1.03);
+}
+

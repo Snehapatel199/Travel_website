@@ -1,0 +1,121 @@
+.tour__content img {
+  width: 100%;
+  border-radius: 18px;
+  margin-bottom: 1.2rem;
+  object-fit: cover;
+  max-height: 480px;
+}
+
+.tour__info h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.tour__info span {
+  color: var(--text-color);
+  font-size: 0.95rem;
+}
+
+.tour__info i,
+.tour__reviews i,
+.booking i {
+  color: var(--secondary-color);
+}
+
+.tour__extra-details {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin: 1.2rem 0;
+}
+
+.tour__reviews h4 {
+  margin-bottom: 1rem;
+}
+
+.rating__group span {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--secondary-color);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.rating__group span.active {
+  background: var(--secondary-color);
+  color: #fff;
+}
+
+.review__input {
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 0.5rem;
+  border-radius: 10px;
+}
+
+.review__input input {
+  width: 100%;
+  border: none;
+  outline: none;
+}
+
+.review__item {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  padding: 1rem 0;
+}
+
+.booking {
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 18px;
+  padding: 1.2rem;
+  position: sticky;
+  top: 80px;
+}
+
+.booking__top h3 {
+  font-size: 1.4rem;
+}
+
+.booking__top span {
+  color: var(--text-color);
+}
+
+.booking__form h5 {
+  margin: 1.2rem 0 1rem;
+}
+
+.booking__form input {
+  width: 100%;
+  padding: 0.7rem;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.booking__bottom .total {
+  font-weight: 600;
+  margin-top: 0.6rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+@media only screen and (max-width: 992px) {
+  .booking {
+    position: static;
+    margin-top: 2rem;
+  }
+}
+
+@media only screen and (max-width: 576px) {
+  .tour__info h2 {
+    font-size: 1.6rem;
+  }
+
+  .tour__extra-details {
+    flex-wrap: wrap;
+    gap: 0.8rem;
+  }
+}
+

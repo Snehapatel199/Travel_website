@@ -1,0 +1,106 @@
+.header {
+  width: 100%;
+  height: 80px;
+  line-height: 80px;
+  background: #fff;
+  transition: 0.2s ease;
+}
+
+.logo img {
+  width: 120px;
+}
+
+.menu {
+  margin-bottom: 0;
+}
+
+.nav_item a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.nav_item a:hover {
+  color: orange;
+}
+
+.active_link {
+  color: orange !important;
+}
+
+.nav_right .login_link {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.register_btn {
+  background: orange !important;
+  border: none !important;
+  padding: 6px 16px !important;
+  border-radius: 20px !important;
+  color: white !important;
+}
+
+.sticky__header {
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 999;
+  box-shadow: 0 3px 14px -5px #ddd;
+  backdrop-filter: blur(2px);
+}
+
+.mobile__menu {
+  display: none;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+.user__name {
+  font-size: 0.9rem;
+  color: var(--heading-color);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+@media only screen and (max-width: 992px) {
+  .logo img {
+    width: 100px;
+  }
+
+  .navigation {
+    width: 100%;
+    height: max-content;
+    position: absolute;
+    top: 80px;
+    left: 0;
+    z-index: 999;
+    display: none;
+  }
+
+  .menu {
+    width: 100%;
+    padding: 1rem 0;
+    background: #fff;
+    margin: auto;
+    border-bottom: 1px solid #eee;
+    flex-direction: column;
+    row-gap: 1rem !important;
+  }
+
+  .show__menu {
+    display: block;
+  }
+
+  .mobile__menu {
+    display: block;
+  }
+}
+
+@media only screen and (max-width: 576px) {
+  .nav_right .register_btn {
+    padding: 0.3rem 0.8rem !important;
+    font-size: 0.85rem;
+  }
+}

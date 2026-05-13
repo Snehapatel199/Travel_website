@@ -1,0 +1,83 @@
+.tour__card {
+  border: none;
+  box-shadow: rgba(0, 0, 0, 0.08) 0px 4px 14px;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tour__card:hover {
+  transform: translateY(-4px);
+  box-shadow: rgba(0, 0, 0, 0.12) 0px 8px 20px;
+}
+
+.tour__img {
+  position: relative;
+}
+
+.tour__img img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.tour__img span {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--secondary-color);
+  color: #fff;
+  padding: 0.25rem 0.6rem;
+  border-radius: 50px;
+  font-size: 0.85rem;
+}
+
+.tour__location,
+.tour__rating {
+  color: var(--text-color);
+  font-size: 0.9rem;
+}
+
+.tour__title {
+  margin-top: 0.8rem;
+  font-size: 1.05rem;
+}
+
+.tour__title a:hover {
+  color: var(--secondary-color);
+}
+
+.card__bottom h5 {
+  color: var(--heading-color);
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.card__bottom h5 span {
+  color: var(--text-color);
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+
+.booking__btn {
+  background: var(--secondary-color) !important;
+  border-radius: 50px !important;
+  padding: 0.4rem 1rem !important;
+}
+
+.booking__btn a {
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+.rating__count {
+  color: var(--text-color);
+  font-weight: 400;
+}
+
+@media only screen and (max-width: 576px) {
+  .tour__img img {
+    height: 200px;
+  }
+}
+

@@ -1,0 +1,51 @@
+.admin__section {
+  padding: 70px 0;
+}
+
+.admin__card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: rgba(0, 0, 0, 0.08) 0 8px 20px;
+  padding: 1.2rem;
+}
+
+.admin__stat {
+  text-align: center;
+}
+
+.admin__stat h3 {
+  margin: 0;
+}
+
+.admin__table th,
+.admin__table td {
+  vertical-align: middle;
+  font-size: 0.9rem;
+}
+
+.admin__form input,
+.admin__form textarea {
+  width: 100%;
+  padding: 0.65rem 0.8rem;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  outline: none;
+}
+
+.admin__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 0.2rem 0.6rem;
+  font-size: 0.75rem;
+  text-transform: capitalize;
+  background: #eef4ff;
+  color: #0b3d91;
+}
+
+.admin__badge--admin {
+  background: rgba(245, 77, 77, 0.12);
+  color: #b30000;
+}
+
